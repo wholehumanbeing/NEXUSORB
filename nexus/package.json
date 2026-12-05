@@ -10,25 +10,35 @@
     "ingest": "tsx scripts/ingest-data.ts"
   },
   "dependencies": {
-    "next": "14.1.0",
-    "react": "^18.2.0", 
-    "react-dom": "^18.2.0",
-    "typescript": "^5.3.3",
-    "@types/node": "^20.11.5",
-    "@types/react": "^18.2.48",
-    "@types/react-dom": "^18.2.18",
-    "three": "^0.160.0",
-    "@react-three/fiber": "^8.15.0",
-    "@react-three/drei": "^9.95.0",
-    "zustand": "^4.4.7",
+    "@google/generative-ai": "^0.24.1",
+    "@react-three/drei": "^10",
+    "@react-three/fiber": "^9",
     "@stitches/react": "^1.2.8",
-    "tailwindcss": "^3.4.1",
-    "autoprefixer": "^10.4.17",
-    "postcss": "^8.4.33",
-    "neo4j-driver": "^5.16.0",
     "@supabase/supabase-js": "^2.38.5",
+    "@types/node": "^20.11.5",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.17",
     "gsap": "^3.12.2",
-    "framer-motion": "^10.16.16",
-    "tsx": "^4.7.0"
+    "neo4j-driver": "^5.16.0",
+    "next": "^15.5.29",
+    "pg": "^8.16.3",
+    "postcss": "^8.5.34",
+    "react": "~19.2.9",
+    "react-dom": "~19.2.9",
+    "tailwindcss": "^3.4.1",
+    "three": "^0.160.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "zustand": "^4.4.7"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "$postcss"
+    }
+  },
+  "engines": {
+    "node": "^22 || ^24"
   }
 }
